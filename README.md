@@ -19,7 +19,7 @@
 
 ## Попередження під час запуску
 
-Під час перевірки версії 4.1.1.97 гра показала повідомлення «Файли гри пошкоджено». У журналі перевірки цілісності зафіксовано відмінності в усіх 33 замінених текстових файлах. Гра попереджає про можливу нестабільність. Стабільність у грі не перевірено.
+Після встановлення українізатора гра може показати повідомлення «Файли гри пошкоджено». Під час перевірки версії 4.1.1.97 гра виявила, що 33 текстові файли відрізняються від оригіналів. За досвідом автора перекладу, достатньо натиснути **ОК**, щоб продовжити гру.
 
 <details>
 <summary>Показати скриншот попередження українською</summary>
@@ -41,6 +41,6 @@
 3. Copy the archive’s `GameData` folder into the game folder and allow files to be replaced.
 4. Select **English (United States)** in the game to use this translation. Selecting Ukrainian loads the built-in translation.
 
-**Startup warning.** The game flagged all 33 modified text files during integrity checks and warned of possible instability. Gameplay stability has not been tested. To uninstall, restore the matching backup or verify game files in Steam. Game updates may overwrite the translation.
+**Startup warning.** The game may display a file integrity warning because the translation replaces 33 text files. The author reports that clicking **OK** allows play to continue. To uninstall, restore the matching backup or verify game files in Steam. Game updates may overwrite the translation.
 
 This is an unofficial community project by [Magus1131](https://github.com/Magus1131). It is not affiliated with Keen Software House.
